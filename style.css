@@ -1,0 +1,125 @@
+body {
+    background: #21b9a5;
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    background: #0a859b;
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    border: 8px solid #1432b8;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.7);
+    padding: 0 30px 15px 30px;
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+}
+
+h1 {
+    font-size: 2.2em;
+    color: #090b7a;
+    text-shadow: 2px 2px 0 #1879c9;
+    margin-bottom: 15px;
+    background-color: #46bfe4;
+    width: fit-content;
+    border-radius: 50px;
+    align-self: center;
+    padding: 10px 30px;
+    border: solid #0b1e75;
+}
+
+#tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(5, 100px);
+    grid-template-rows: repeat(5, 100px);
+    gap: 3px;
+    background: #3b1f04;
+    border: 4px solid #123cc7;
+    margin: 0 auto 20px;
+    width: fit-content;
+    padding: 3px;
+}
+
+.celula {
+    background: #31dde9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5em;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.celula.mosqueteiro {
+    color: #9605da;
+    text-shadow: 1px 1px 0 #1fda38;
+}
+
+.celula.guarda {
+    color: #020335;
+    text-shadow: 1px 1px 0 #ccc;
+}
+
+.celula.selecionada {
+    border: 4px solid rgb(4, 38, 61);
+    transform: scale(1.05);
+}
+
+.celula.movimento-valido {
+    background: #10cac1;
+    border: 2px solid #062972;
+    cursor: pointer;
+}
+
+.celula.movimento-valido:hover {
+    background: #043352;
+}
+
+#info {
+    background: rgba(102, 204, 218, 0.9);
+    border: 2px solid #0724cc;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+#turno {
+    font-weight: bold;
+    color: #092e74;
+    margin-bottom: 8px;
+}
+
+#mensagem {
+    font-style: italic;
+    color: #5a3e1a;
+    min-height: 1.5em;
+}
+
+button {
+    background: #084c99;
+    color: #f4e4c1;
+    border: 2px solid #1eaad4;
+    border-radius: 6px;
+    padding: 10px 25px;
+    font-size: 1em;
+    font-family: 'Georgia', serif;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #7a562a;
+    border-color: #ffd700;
+}
