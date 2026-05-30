@@ -1,5 +1,14 @@
+:root {
+    --cor1: #386641;
+    --cor2: #6A994E;
+    --cor3: #A7C957;
+    --cor4: #F2E8CF;
+    --cor5: #BC4749;
+}
+
+
 body {
-    background: #21b9a5;
+    background: var(--cor4);
     font-family: 'Georgia', serif;
     display: flex;
     justify-content: center;
@@ -7,32 +16,38 @@ body {
     min-height: 100vh;
 }
 
+.hero {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 30px;
+}
+
+
 #app {
     display: flex;
     flex-direction: column;
-    background: #0a859b;
+    background: var(--cor3);
     background-size: 20px 20px;
     background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
-    border: 8px solid #1432b8;
+    border: 8px solid var(--cor1);
     border-radius: 10px;
     box-shadow: 0 0 30px rgba(0,0,0,0.7);
-    padding: 0 30px 15px 30px;
+    padding: 30px;
     text-align: center;
     width: 90%;
-    max-width: 700px;
+    max-width: 1024px;
+    gap: 20px;
 }
 
 h1 {
     font-size: 2.2em;
-    color: #090b7a;
-    text-shadow: 2px 2px 0 #1879c9;
-    margin-bottom: 15px;
-    background-color: #46bfe4;
+    color: var(--cor4);
+    text-shadow: 2px 2px 0 var(--cor3);
     width: fit-content;
     border-radius: 50px;
     align-self: center;
-    padding: 10px 30px;
-    border: solid #0b1e75;
+    padding: 20px;
 }
 
 #tabuleiro {
@@ -40,15 +55,14 @@ h1 {
     grid-template-columns: repeat(5, 100px);
     grid-template-rows: repeat(5, 100px);
     gap: 3px;
-    background: #3b1f04;
-    border: 4px solid #123cc7;
-    margin: 0 auto 20px;
+    background: var(--cor1);
+    border: 4px solid var(--cor2);
     width: fit-content;
     padding: 3px;
 }
 
 .celula {
-    background: #31dde9;
+    background: var(--cor4);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -61,65 +75,76 @@ h1 {
 }
 
 .celula.mosqueteiro {
-    color: #9605da;
-    text-shadow: 1px 1px 0 #1fda38;
+    color: var(--cor5);
+    text-shadow: 1px 1px 0 var(--cor1);
 }
 
 .celula.guarda {
-    color: #020335;
+    color: var(--cor1);
     text-shadow: 1px 1px 0 #ccc;
 }
 
 .celula.selecionada {
-    border: 4px solid rgb(4, 38, 61);
+    border: 4px solid var(--cor5);
     transform: scale(1.05);
 }
 
 .celula.movimento-valido {
-    background: #10cac1;
-    border: 2px solid #062972;
+    background: var(--cor3);
+    border: 2px solid var(--cor1);
     cursor: pointer;
 }
 
 .celula.movimento-valido:hover {
-    background: #043352;
+    background: var(--cor2);
 }
 
 #info {
-    background: rgba(102, 204, 218, 0.9);
-    border: 2px solid #0724cc;
+    box-sizing: border-box;
+    background: var(--cor2);
+    border: 2px solid var(--cor1);
     padding: 12px;
-    border-radius: 6px;
+    border-radius: 15px;
     font-size: 1.2em;
-    margin-top: 10px;
+    min-width: 150px;
+    max-height: 526px;
+    height: 90%;
+}
+
+.info_display {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor1);
+    border: solid var(--cor3);
+    border-radius: 15px;
+    gap: 15px;
+    padding: 30px;
 }
 
 #turno {
     font-weight: bold;
-    color: #092e74;
-    margin-bottom: 8px;
+    color: var(--cor4);
 }
 
 #mensagem {
     font-style: italic;
-    color: #5a3e1a;
+    color: var(--cor4);
     min-height: 1.5em;
 }
 
 button {
-    background: #084c99;
+    background: var(--cor2);
     color: #f4e4c1;
-    border: 2px solid #1eaad4;
+    border: 2px solid var(--cor4);
     border-radius: 6px;
     padding: 10px 25px;
     font-size: 1em;
     font-family: 'Georgia', serif;
     cursor: pointer;
     transition: all 0.2s;
-    margin-top: 10px;
 }
 
 button:hover {
-    background: #7a562a;
-    border-color: #ffd700;
+    background: var(--cor5);
+    border-color: var(--cor3);
 }
